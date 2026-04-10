@@ -1,0 +1,163 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-Kisan Samman Nidhi",
+    "description": "Direct income support of ₹6,000 per year to small and marginal farmer families across India, paid in three equal installments.",
+    "eligibility": {
+      "occupations": ["farmer"],
+      "maxIncomeRange": "2l_3l",
+      "requiresLandOwnership": true,
+      "minAge": 18
+    },
+    "requiredDocuments": ["Aadhaar Card", "Land Ownership Record", "Bank Account Details", "Voter ID"],
+    "benefitAmount": 6000,
+    "benefitLabel": "₹6,000/year",
+    "deadline": "2026-04-16",
+    "deadlineDays": 6,
+    "state": "all",
+    "category": "agriculture",
+    "icon": "🌾",
+    "color": "hsl(145, 65%, 50%)"
+  },
+  {
+    "id": "pmay-housing",
+    "name": "PMAY Housing Scheme",
+    "description": "Financial assistance for construction of pucca houses to eligible rural and urban poor families under Pradhan Mantri Awas Yojana.",
+    "eligibility": {
+      "maxIncomeRange": "3l_5l",
+      "minAge": 21,
+      "occupations": ["farmer", "worker", "unemployed", "homemaker"]
+    },
+    "requiredDocuments": ["Aadhaar Card", "Income Certificate", "Land Document", "Bank Account Details", "Address Proof"],
+    "benefitAmount": 120000,
+    "benefitLabel": "₹1.2 Lakh subsidy",
+    "deadline": "2026-05-30",
+    "deadlineDays": 50,
+    "state": "all",
+    "category": "housing",
+    "icon": "🏠",
+    "color": "hsl(230, 85%, 60%)"
+  },
+  {
+    "id": "national-scholarship",
+    "name": "National Scholarship Portal",
+    "description": "Merit-cum-means scholarship for students from economically weaker sections pursuing higher education in recognized institutions.",
+    "eligibility": {
+      "occupations": ["student"],
+      "maxIncomeRange": "2l_3l",
+      "minAge": 16,
+      "maxAge": 30,
+      "educationLevels": ["secondary", "higher_secondary", "graduate", "postgraduate"]
+    },
+    "requiredDocuments": ["Aadhaar Card", "Income Certificate", "Education Certificate", "Bank Account Details", "Institute Verification"],
+    "benefitAmount": 25000,
+    "benefitLabel": "₹25,000/year",
+    "deadline": "2026-04-20",
+    "deadlineDays": 10,
+    "state": "all",
+    "category": "education",
+    "icon": "🎓",
+    "color": "hsl(260, 70%, 60%)"
+  },
+  {
+    "id": "old-age-pension",
+    "name": "Old Age Pension Scheme",
+    "description": "Monthly pension support for senior citizens aged 60 and above belonging to below poverty line families under NSAP.",
+    "eligibility": {
+      "minAge": 60,
+      "maxIncomeRange": "1l_2l",
+      "occupations": ["senior_citizen", "unemployed"]
+    },
+    "requiredDocuments": ["Aadhaar Card", "Age Proof Certificate", "BPL Card", "Bank Account Details"],
+    "benefitAmount": 3000,
+    "benefitLabel": "₹3,000/year",
+    "deadline": "2026-06-15",
+    "deadlineDays": 66,
+    "state": "all",
+    "category": "pension",
+    "icon": "👴",
+    "color": "hsl(35, 95%, 55%)"
+  },
+  {
+    "id": "widow-pension",
+    "name": "Widow Pension Scheme",
+    "description": "Financial assistance to widowed women below poverty line under the Indira Gandhi National Widow Pension Scheme.",
+    "eligibility": {
+      "genders": ["female"],
+      "maritalStatus": ["widowed"],
+      "maxIncomeRange": "1l_2l",
+      "minAge": 18
+    },
+    "requiredDocuments": ["Aadhaar Card", "Death Certificate of Spouse", "Income Certificate", "Bank Account Details", "BPL Card"],
+    "benefitAmount": 3000,
+    "benefitLabel": "₹3,000/year",
+    "deadline": "2026-07-01",
+    "deadlineDays": 82,
+    "state": "all",
+    "category": "pension",
+    "icon": "💐",
+    "color": "hsl(330, 70%, 55%)"
+  },
+  {
+    "id": "free-laptop",
+    "name": "Free Laptop Scheme (TN)",
+    "description": "Government of Tamil Nadu provides free laptops to students who have passed Class 12 with good marks in government and aided schools.",
+    "eligibility": {
+      "occupations": ["student"],
+      "states": ["Tamil Nadu"],
+      "minAge": 16,
+      "maxAge": 25,
+      "educationLevels": ["higher_secondary", "graduate"]
+    },
+    "requiredDocuments": ["Aadhaar Card", "Class 12 Marksheet", "School Bonafide Certificate", "Community Certificate"],
+    "benefitAmount": 20000,
+    "benefitLabel": "₹20,000 (Laptop)",
+    "deadline": "2026-04-25",
+    "deadlineDays": 15,
+    "state": "Tamil Nadu",
+    "category": "education",
+    "icon": "💻",
+    "color": "hsl(200, 80%, 55%)"
+  },
+  {
+    "id": "farmer-fertilizer",
+    "name": "Farmer Fertilizer Subsidy",
+    "description": "Subsidy on fertilizer purchases for registered farmers to reduce input costs and promote sustainable agriculture practices.",
+    "eligibility": {
+      "occupations": ["farmer"],
+      "requiresLandOwnership": true,
+      "minAge": 18
+    },
+    "requiredDocuments": ["Aadhaar Card", "Land Record", "Farmer Registration Card", "Bank Account Details"],
+    "benefitAmount": 5000,
+    "benefitLabel": "₹5,000/year",
+    "deadline": "2026-05-10",
+    "deadlineDays": 30,
+    "state": "all",
+    "category": "subsidy",
+    "icon": "🧪",
+    "color": "hsl(100, 60%, 45%)"
+  },
+  {
+    "id": "girl-child-education",
+    "name": "Girl Child Education Scheme",
+    "description": "Financial support for education of girl children from economically weaker families under Beti Bachao Beti Padhao initiative.",
+    "eligibility": {
+      "genders": ["female"],
+      "occupations": ["student"],
+      "maxIncomeRange": "2l_3l",
+      "minAge": 6,
+      "maxAge": 25,
+      "educationLevels": ["primary", "secondary", "higher_secondary", "graduate"]
+    },
+    "requiredDocuments": ["Aadhaar Card", "Birth Certificate", "Education Certificate", "Income Certificate", "Bank Account Details"],
+    "benefitAmount": 15000,
+    "benefitLabel": "₹15,000/year",
+    "deadline": "2026-05-15",
+    "deadlineDays": 35,
+    "state": "all",
+    "category": "welfare",
+    "icon": "👧",
+    "color": "hsl(340, 75%, 60%)"
+  }
+]
